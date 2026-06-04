@@ -1,0 +1,36 @@
+name: manor_mist
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  table_calendar: ^3.1.2
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/hero.png
+    - assets/images/hall1.jpg
+    - assets/images/hall2.jpg
+    - assets/images/hall3.jpg
+    - assets/images/hall4.jpg
+    - assets/images/hall5.jpg
+    - assets/images/hall6.jpg
+    - assets/images/hall7.jpg
